@@ -1,7 +1,7 @@
 ---
-title: Memory *
+title: Claude Code
 type: docs
-weight: 1
+weight: 10
 bookFlatSection: false
 bookCollapseSection: true
 ---

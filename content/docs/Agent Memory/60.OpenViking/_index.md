@@ -1,7 +1,7 @@
 ---
-title: Openclaw
+title: OpenViking *
 type: docs
-weight: 1
+weight: 60
 bookFlatSection: false
 bookCollapseSection: true
 ---

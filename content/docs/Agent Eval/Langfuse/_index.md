@@ -1,7 +1,7 @@
 ---
-title: Hermes
+title: Langfuse
 type: docs
-weight: 1
+weight: 2
 bookFlatSection: false
 bookCollapseSection: true
 ---

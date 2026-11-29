@@ -1,5 +1,5 @@
 ---
-title: llm-as-judge
+title: LLM-as-Judge
 type: docs
 weight: 10
 bookFlatSection: false

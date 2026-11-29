@@ -1,7 +1,7 @@
 ---
-title: managed agents
+title: Memory *
 type: docs
-weight: 1
+weight: 50
 bookFlatSection: false
 bookCollapseSection: true
 ---

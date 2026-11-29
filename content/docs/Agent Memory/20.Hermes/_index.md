@@ -1,7 +1,7 @@
 ---
-title: Claude Code
+title: Hermes
 type: docs
-weight: 2
+weight: 20
 bookFlatSection: false
 bookCollapseSection: true
 ---
